@@ -1,0 +1,35 @@
+{
+  "name": "arranca",
+  "version": "0.0.0",
+  "description": "Tutorial interactivo en la terminal: de usar un chatbot a construir con Claude Code, Codex u OpenCode. En español.",
+  "type": "module",
+  "bin": {
+    "arranca": "bin/arranca.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "python3 scripts/demo_gif.py"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "tutorial",
+    "claude-code",
+    "codex",
+    "opencode",
+    "principiantes",
+    "espanol",
+    "aprender"
+  ],
+  "author": "Victor Barrera",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/victorbarrera1/arranca.git"
+  }
+}
