@@ -1,6 +1,6 @@
 {
   "name": "arranca",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Tutorial interactivo en la terminal: de usar un chatbot a construir con Claude Code, Codex u OpenCode. En español.",
   "type": "module",
   "bin": {
