@@ -3,7 +3,7 @@ import { completar, leerEstado, rutaEstado } from './estado.js';
 import { LECCIONES } from './lecciones.js';
 import { c, confirmar, escribir } from './terminal.js';
 
-export const VERSION = '0.1.0';
+export const VERSION = '0.1.1';
 
 const AYUDA = `arranca: de usar un chatbot a construir con un agente de código, paso a paso.
 
